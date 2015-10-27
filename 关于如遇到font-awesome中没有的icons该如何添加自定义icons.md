@@ -26,6 +26,6 @@
 
 ### 步骤四：
 
-下载完成后打开文件夹中的html即可查看已制作完成的Icons，下载解压后的文件如下图所示，其中demo-files文件夹、fonts文件夹、styles.css文件、selection.json文件均可直接复制到根目录下，demo.html中的代码及以上文件的路径虚按照需求的路径更改（主要指styles.css），代码例如```<span class="icona-square"></span>```，此代码即为Icons的代码
+下载完成后打开文件夹中的html即可查看已制作完成的Icons，下载解压后的文件如下图所示，其中demo-files文件夹、fonts文件夹、styles.css文件、selection.json文件均可直接复制到根目录下，demo.html中的代码及以上文件的路径虚按照需求的路径更改（主要指styles.css），代码例如```<span class="icon-square"></span>```，此代码中icon-square中的square即为上一步中你自定义的命名，此即为Icons的代码.
 
 ![](http://d.pcs.baidu.com/thumbnail/f08b0af34f4f715094af9478805c4917?fid=3327028251-250528-179033487032820&time=1445936400&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-F3gZB4dWnWLmChweMVPgPfV9wHA%3D&rt=sh&expires=2h&r=215801448&sharesign=unknown&size=c710_u500&quality=100)
